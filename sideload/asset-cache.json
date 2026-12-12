@@ -142,5 +142,21 @@
       "NSCameraUsageDescription": "Scan QR labels and take plant journal photos."
     },
     "sha256": "b2e92e086abccde4d243a604865243516dda53c9bdba4bf4b9b8d21a2223955f"
+  },
+  "871011381": {
+    "fingerprint": [
+      "https://github.com/2xytalha/Loglet/releases/download/v1.5.2/Loglet-v1.5.2-unsigned.ipa",
+      1908150,
+      "2026-12-12T17:11:02Z",
+      "sha256:63e529b6d355f4bd14cdd569b9765efd5d2fad9a12f9d0c80bf3ec8417d7893e"
+    ],
+    "bundle": "com.talhaates.loglet",
+    "version": "1.5.2",
+    "build": "8",
+    "minimum": "17.0",
+    "privacy": {
+      "NSFaceIDUsageDescription": "Unlock your private budget."
+    },
+    "sha256": "63e529b6d355f4bd14cdd569b9765efd5d2fad9a12f9d0c80bf3ec8417d7893e"
   }
 }

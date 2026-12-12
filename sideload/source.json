@@ -124,6 +124,33 @@
           "NSCameraUsageDescription": "Scan QR labels and take plant journal photos."
         }
       }
+    },
+    {
+      "name": "Loglet",
+      "bundleIdentifier": "com.talhaates.loglet",
+      "developerName": "Talha Ateş",
+      "subtitle": "Your money, simply logged.",
+      "localizedDescription": "Private, offline-first manual budget tracking for iPhone. Income and expenses, wallets, goals, recurring payments, subscriptions, reports and portable JSON/CSV backups. No ads, accounts, subscriptions or bank connections.",
+      "iconURL": "https://raw.githubusercontent.com/2xytalha/Loglet/main/Brand/icon.png",
+      "tintColor": "#216E4F",
+      "category": "finance",
+      "versions": [
+        {
+          "version": "1.5.2",
+          "buildVersion": "8",
+          "date": "2026-12-12T17:11:03Z",
+          "localizedDescription": "Loglet 1.5.2 — see the GitHub release for details.",
+          "downloadURL": "https://github.com/2xytalha/Loglet/releases/download/v1.5.2/Loglet-v1.5.2-unsigned.ipa",
+          "size": 1908150,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlock your private budget."
+        }
+      }
     }
   ],
   "news": []
