@@ -37,6 +37,21 @@
       "tintColor": "#416B50",
       "category": "lifestyle",
       "entitlements": []
+    },
+    {
+      "repository": "2xytalha/Loglet",
+      "minVersion": "1.0.0",
+      "includePrereleases": false,
+      "allowPendingRelease": true,
+      "name": "Loglet",
+      "bundleIdentifier": "com.2xytalha.loglet",
+      "developerName": "Talha Ateş",
+      "subtitle": "Your money, simply logged.",
+      "localizedDescription": "A private, offline-first manual budget tracker for iPhone. Quick expense and income logging, payday-based cycles, spending charts, and portable JSON/CSV backups. No ads, accounts, subscriptions or bank connections.",
+      "iconURL": "https://raw.githubusercontent.com/2xytalha/Loglet/main/Brand/icon.png",
+      "tintColor": "#216E4F",
+      "category": "finance",
+      "entitlements": []
     }
   ]
 }

@@ -60,7 +60,7 @@ for app in CONFIG["apps"]:
     if app["bundleIdentifier"] in seen:
         raise ValueError("Duplicate app bundle identifier")
     seen.add(app["bundleIdentifier"])
-    entry = {k: v for k, v in app.items() if k not in ("repository", "minVersion", "includePrereleases", "entitlements")}
+    entry = {k: v for k, v in app.items() if k not in ("repository", "minVersion", "includePrereleases", "entitlements", "allowPendingRelease")}
     entry["versions"] = []
     privacy = {}
     releases = fetch_releases(app["repository"])
@@ -92,6 +92,9 @@ for app in CONFIG["apps"]:
         entry["versions"].append(dict(version=record["version"], buildVersion=record["build"], date=release["published_at"], localizedDescription=description, downloadURL=asset["browser_download_url"], size=asset["size"], minOSVersion=record["minimum"]))
         print("Verified:", app["name"], tag, record["bundle"], record["build"], asset["size"], flush=True)
     if not entry["versions"]:
+        if app.get("allowPendingRelease", False):
+            print("Pending first verified IPA; not published:", app["name"], flush=True)
+            continue
         raise ValueError("No verified IPA releases for " + app["name"])
     entry["appPermissions"] = dict(entitlements=app["entitlements"], privacy=privacy)
     source["apps"].append(entry)
