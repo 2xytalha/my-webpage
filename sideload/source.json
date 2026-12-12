@@ -1,0 +1,130 @@
+{
+  "name": "2xytalha",
+  "identifier": "com.2xytalha.apps.source",
+  "sourceURL": "https://raw.githubusercontent.com/2xytalha/my-webpage/main/sideload/source.json",
+  "subtitle": "Independent apps by Talha Ateş",
+  "description": "A single catalog for my iPhone apps. No ads, no subscriptions.",
+  "iconURL": "https://github.com/2xytalha.png?size=256",
+  "website": "https://talhaates.qd.je",
+  "tintColor": "#416B50",
+  "apps": [
+    {
+      "name": "SwipeClean",
+      "bundleIdentifier": "com.talha.swipeclean",
+      "developerName": "Talha Ateş",
+      "subtitle": "Swipe to clean your photo library.",
+      "localizedDescription": "Review photos and videos, swipe to keep or mark for deletion, and confirm your selection with iOS. No ads, accounts or analytics.",
+      "iconURL": "https://raw.githubusercontent.com/2xytalha/SwipeClean/main/sideload/icon-v0.4.jpg",
+      "tintColor": "#008F7A",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "0.4.1",
+          "buildVersion": "6",
+          "date": "2026-12-10T01:56:01Z",
+          "localizedDescription": "12 languages: Turkish, English, Simplified Chinese, Japanese, Arabic, German, Spanish, Brazilian Portuguese, French, Hindi, Indonesian and Russian. Settings changes refresh the interface and return to Home while preserving review progress. Four-column iOS-style icon grid; eight matching icon and accent color options.",
+          "downloadURL": "https://github.com/2xytalha/SwipeClean/releases/download/v0.4.1/SwipeClean-v0.4.1-unsigned.ipa",
+          "size": 7776320,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.4.0",
+          "buildVersion": "5",
+          "date": "2026-12-10T01:22:53Z",
+          "localizedDescription": "More room for media with a compact swipe header. Native Settings tab; streamlined controls and category-only compression. Double-tap preview and swipe-down dismissal at normal zoom.",
+          "downloadURL": "https://github.com/2xytalha/SwipeClean/releases/download/v0.4.0/SwipeClean-v0.4.0-unsigned.ipa",
+          "size": 6489540,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.3.1",
+          "buildVersion": "4",
+          "date": "2026-12-10T00:53:29Z",
+          "localizedDescription": "Fixed transparent tutorial backgrounds; separate Home and Swipe guides, individually replayable. Removed pixel dimensions and raw GPS coordinates; show estimated size and available album names. Compression is exclusive to Large files, with a keep-original option and deletion review after a successful smaller copy.",
+          "downloadURL": "https://github.com/2xytalha/SwipeClean/releases/download/v0.3.1/SwipeClean-v0.3.1-unsigned.ipa",
+          "size": 468561,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.3.0",
+          "buildVersion": "3",
+          "date": "2026-12-10T00:18:01Z",
+          "localizedDescription": "SwipeClean 0.3.0 — see the GitHub release for details.",
+          "downloadURL": "https://github.com/2xytalha/SwipeClean/releases/download/v0.3.0/SwipeClean-unsigned.ipa",
+          "size": 443207,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.2.0",
+          "buildVersion": "2",
+          "date": "2026-12-09T22:22:01Z",
+          "localizedDescription": "Top-left toolbar button opens gallery statistics. Newest, oldest and random review order with preference persistence. Developer section with GitHub, website and app version.",
+          "downloadURL": "https://github.com/2xytalha/SwipeClean/releases/download/v0.2.0/SwipeClean-v0.2.0-unsigned.ipa",
+          "size": 273845,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-09T22:21:57Z",
+          "localizedDescription": "Swipe left to mark photos and videos for deletion; swipe right to keep. Undo decisions, review selected media and restore items before deletion. PhotoKit integration with the native iOS deletion confirmation.",
+          "downloadURL": "https://github.com/2xytalha/SwipeClean/releases/download/v0.1.0/SwipeClean-v0.1.0-unsigned.ipa",
+          "size": 240589,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "SwipeClean needs access to review and delete only the photos and videos you choose. / Seçtiğiniz fotoğraf ve videoları incelemek ve silmek için galeri erişimi gerekir."
+        }
+      }
+    },
+    {
+      "name": "Nurturia",
+      "bundleIdentifier": "com.talhaates.nurturia",
+      "developerName": "Talha Ateş",
+      "subtitle": "Grow together, naturally.",
+      "localizedDescription": "A private offline plant care companion for iPhone. Smart soil checks, 172 plant entries, a growth journal, garden statistics, QR labels and portable backups. No ads or subscriptions.",
+      "iconURL": "https://raw.githubusercontent.com/2xytalha/Nurturia/main/PlantCare/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#416B50",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "12",
+          "date": "2026-12-11T21:36:38Z",
+          "localizedDescription": "Read selected file bytes in the picker delegate instead of waiting for SwiftUI dismissal. Automatically import valid records into an empty garden; preview and choose merge, matching-ID recovery or replacement for existing gardens. Visible restore status, counts and errors; optional conversion of old synthetic records. Added automated restore-plan tests.",
+          "downloadURL": "https://github.com/2xytalha/Nurturia/releases/download/v1.0.2/Nurturia-v1.0.2-unsigned.ipa",
+          "size": 1216390,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.1",
+          "buildVersion": "11",
+          "date": "2026-12-11T21:23:25Z",
+          "localizedDescription": "Xcode 26 / iOS 26 SDK required for native Liquid Glass navigation. Native UIKit document picker accepts JSON and generic data; single export presenter and clearer file errors. Same bundle ID and backup schema. A remaining restore callback issue was addressed in 1.0.2.",
+          "downloadURL": "https://github.com/2xytalha/Nurturia/releases/download/v1.0.1/Nurturia-v1.0.1-unsigned.ipa",
+          "size": 1200061,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "10",
+          "date": "2026-12-11T21:01:33Z",
+          "localizedDescription": "Production identity and new bundle ID; temporary DEBUG tools removed. Per-plant notifications, test notification, monthly backup reminder, CSV, journal filters and privacy controls. Launch screen, dark/tinted icon assets and additional localization and care guidance.",
+          "downloadURL": "https://github.com/2xytalha/Nurturia/releases/download/v1.0.0/Nurturia-v1.0.0-unsigned.ipa",
+          "size": 1133276,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Scan QR labels and take plant journal photos."
+        }
+      }
+    }
+  ],
+  "news": []
+}

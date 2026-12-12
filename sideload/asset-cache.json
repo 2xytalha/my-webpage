@@ -1,0 +1,146 @@
+{
+  "858196558": {
+    "fingerprint": [
+      "https://github.com/2xytalha/SwipeClean/releases/download/v0.4.1/SwipeClean-v0.4.1-unsigned.ipa",
+      7776320,
+      "2026-12-10T01:56:00Z",
+      "sha256:0284f5bedaa871c11cfef9adaf90f6ed6646e85361f808c02fd216101a4ba18a"
+    ],
+    "bundle": "com.talha.swipeclean",
+    "version": "0.4.1",
+    "build": "6",
+    "minimum": "17.0",
+    "privacy": {
+      "NSPhotoLibraryUsageDescription": "SwipeClean needs access to review and delete only the photos and videos you choose. / Seçtiğiniz fotoğraf ve videoları incelemek ve silmek için galeri erişimi gerekir."
+    },
+    "sha256": "0284f5bedaa871c11cfef9adaf90f6ed6646e85361f808c02fd216101a4ba18a"
+  },
+  "858097070": {
+    "fingerprint": [
+      "https://github.com/2xytalha/SwipeClean/releases/download/v0.4.0/SwipeClean-v0.4.0-unsigned.ipa",
+      6489540,
+      "2026-12-10T01:22:52Z",
+      "sha256:672e19f808f7dff14297c2dfe15039b188d75f1a112f4d1762160a6a99d228de"
+    ],
+    "bundle": "com.talha.swipeclean",
+    "version": "0.4.0",
+    "build": "5",
+    "minimum": "17.0",
+    "privacy": {
+      "NSPhotoLibraryUsageDescription": "SwipeClean needs access to review and delete only the photos and videos you choose. / Seçtiğiniz fotoğraf ve videoları incelemek ve silmek için galeri erişimi gerekir."
+    },
+    "sha256": "672e19f808f7dff14297c2dfe15039b188d75f1a112f4d1762160a6a99d228de"
+  },
+  "858003858": {
+    "fingerprint": [
+      "https://github.com/2xytalha/SwipeClean/releases/download/v0.3.1/SwipeClean-v0.3.1-unsigned.ipa",
+      468561,
+      "2026-12-10T00:53:28Z",
+      "sha256:e9b2ae746e80d38600d4bd864d07d7d7d21eb2bcf65f58b88fb587a9b94ad864"
+    ],
+    "bundle": "com.talha.swipeclean",
+    "version": "0.3.1",
+    "build": "4",
+    "minimum": "17.0",
+    "privacy": {
+      "NSPhotoLibraryUsageDescription": "SwipeClean needs access to review and delete only the photos and videos you choose. / Seçtiğiniz fotoğraf ve videoları incelemek ve silmek için galeri erişimi gerekir."
+    },
+    "sha256": "e9b2ae746e80d38600d4bd864d07d7d7d21eb2bcf65f58b88fb587a9b94ad864"
+  },
+  "857894790": {
+    "fingerprint": [
+      "https://github.com/2xytalha/SwipeClean/releases/download/v0.3.0/SwipeClean-unsigned.ipa",
+      443207,
+      "2026-12-10T00:17:56Z",
+      "sha256:b9b09392746af79f22d8496a9b44cc66a4a016723df393b4c92ea0c03aef9352"
+    ],
+    "bundle": "com.talha.swipeclean",
+    "version": "0.3.0",
+    "build": "3",
+    "minimum": "17.0",
+    "privacy": {
+      "NSPhotoLibraryUsageDescription": "SwipeClean needs access to review and delete only the photos and videos you choose. / Seçtiğiniz fotoğraf ve videoları incelemek ve silmek için galeri erişimi gerekir."
+    },
+    "sha256": "b9b09392746af79f22d8496a9b44cc66a4a016723df393b4c92ea0c03aef9352"
+  },
+  "857524265": {
+    "fingerprint": [
+      "https://github.com/2xytalha/SwipeClean/releases/download/v0.2.0/SwipeClean-v0.2.0-unsigned.ipa",
+      273845,
+      "2026-12-09T22:22:00Z",
+      "sha256:fd00ab3fc08bac6f2983c126d3286d38ca129202c55b8ea4b9753b69c7b450b0"
+    ],
+    "bundle": "com.talha.swipeclean",
+    "version": "0.2.0",
+    "build": "2",
+    "minimum": "17.0",
+    "privacy": {
+      "NSPhotoLibraryUsageDescription": "SwipeClean needs access to review and delete only the photos and videos you choose. / Seçtiğiniz fotoğraf ve videoları incelemek ve silmek için galeri erişimi gerekir."
+    },
+    "sha256": "fd00ab3fc08bac6f2983c126d3286d38ca129202c55b8ea4b9753b69c7b450b0"
+  },
+  "857524057": {
+    "fingerprint": [
+      "https://github.com/2xytalha/SwipeClean/releases/download/v0.1.0/SwipeClean-v0.1.0-unsigned.ipa",
+      240589,
+      "2026-12-09T22:21:56Z",
+      "sha256:93cb242851afce6951831f45d753b7ae3d8507eb694d41f621b8d664ee6c2674"
+    ],
+    "bundle": "com.talha.swipeclean",
+    "version": "0.1.0",
+    "build": "1",
+    "minimum": "17.0",
+    "privacy": {
+      "NSPhotoLibraryUsageDescription": "SwipeClean needs access to review and delete only the photos and videos you choose. / Seçtiğiniz fotoğraf ve videoları incelemek ve silmek için galeri erişimi gerekir."
+    },
+    "sha256": "93cb242851afce6951831f45d753b7ae3d8507eb694d41f621b8d664ee6c2674"
+  },
+  "867360250": {
+    "fingerprint": [
+      "https://github.com/2xytalha/Nurturia/releases/download/v1.0.2/Nurturia-v1.0.2-unsigned.ipa",
+      1216390,
+      "2026-12-11T21:36:36Z",
+      "sha256:925a0c2551857bec1c3d3348c940df3324d70d2cba72f198193e156bd1acdc30"
+    ],
+    "bundle": "com.talhaates.nurturia",
+    "version": "1.0.2",
+    "build": "12",
+    "minimum": "17.0",
+    "privacy": {
+      "NSCameraUsageDescription": "Scan QR labels and take plant journal photos."
+    },
+    "sha256": "925a0c2551857bec1c3d3348c940df3324d70d2cba72f198193e156bd1acdc30"
+  },
+  "867313517": {
+    "fingerprint": [
+      "https://github.com/2xytalha/Nurturia/releases/download/v1.0.1/Nurturia-v1.0.1-unsigned.ipa",
+      1200061,
+      "2026-12-11T21:23:24Z",
+      "sha256:581fb769e8b4a7fea4a3feeb7bc4c0c6b255df85c0590fd4445a0b00540bc6ef"
+    ],
+    "bundle": "com.talhaates.nurturia",
+    "version": "1.0.1",
+    "build": "11",
+    "minimum": "17.0",
+    "privacy": {
+      "NSCameraUsageDescription": "Scan QR labels and take plant journal photos."
+    },
+    "sha256": "581fb769e8b4a7fea4a3feeb7bc4c0c6b255df85c0590fd4445a0b00540bc6ef"
+  },
+  "867240114": {
+    "fingerprint": [
+      "https://github.com/2xytalha/Nurturia/releases/download/v1.0.0/Nurturia-v1.0.0-unsigned.ipa",
+      1133276,
+      "2026-12-11T21:01:32Z",
+      "sha256:b2e92e086abccde4d243a604865243516dda53c9bdba4bf4b9b8d21a2223955f"
+    ],
+    "bundle": "com.talhaates.nurturia",
+    "version": "1.0.0",
+    "build": "10",
+    "minimum": "17.0",
+    "privacy": {
+      "NSCameraUsageDescription": "Scan QR labels and take plant journal photos."
+    },
+    "sha256": "b2e92e086abccde4d243a604865243516dda53c9bdba4bf4b9b8d21a2223955f"
+  }
+}
