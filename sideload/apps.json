@@ -1,0 +1,42 @@
+{
+  "source": {
+    "name": "2xytalha",
+    "identifier": "com.2xytalha.apps.source",
+    "sourceURL": "https://raw.githubusercontent.com/2xytalha/my-webpage/main/sideload/source.json",
+    "subtitle": "Independent apps by Talha Ateş",
+    "description": "A single catalog for my iPhone apps. No ads, no subscriptions.",
+    "iconURL": "https://github.com/2xytalha.png?size=256",
+    "website": "https://talhaates.qd.je",
+    "tintColor": "#416B50"
+  },
+  "apps": [
+    {
+      "repository": "2xytalha/SwipeClean",
+      "minVersion": "0.1.0",
+      "includePrereleases": true,
+      "name": "SwipeClean",
+      "bundleIdentifier": "com.talha.swipeclean",
+      "developerName": "Talha Ateş",
+      "subtitle": "Swipe to clean your photo library.",
+      "localizedDescription": "Review photos and videos, swipe to keep or mark for deletion, and confirm your selection with iOS. No ads, accounts or analytics.",
+      "iconURL": "https://raw.githubusercontent.com/2xytalha/SwipeClean/main/sideload/icon-v0.4.jpg",
+      "tintColor": "#008F7A",
+      "category": "photo-video",
+      "entitlements": []
+    },
+    {
+      "repository": "2xytalha/Nurturia",
+      "minVersion": "1.0.0",
+      "includePrereleases": false,
+      "name": "Nurturia",
+      "bundleIdentifier": "com.talhaates.nurturia",
+      "developerName": "Talha Ateş",
+      "subtitle": "Grow together, naturally.",
+      "localizedDescription": "A private offline plant care companion for iPhone. Smart soil checks, 172 plant entries, a growth journal, garden statistics, QR labels and portable backups. No ads or subscriptions.",
+      "iconURL": "https://raw.githubusercontent.com/2xytalha/Nurturia/main/PlantCare/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#416B50",
+      "category": "lifestyle",
+      "entitlements": []
+    }
+  ]
+}
