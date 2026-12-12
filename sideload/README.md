@@ -6,7 +6,7 @@ One catalog for AltStore Classic and SideStore. Add this URL in Sources:
 https://raw.githubusercontent.com/2xytalha/my-webpage/main/sideload/source.json
 ```
 
-Apps: [SwipeClean](https://github.com/2xytalha/SwipeClean) [Nurturia](https://github.com/2xytalha/Nurturia), and [Loglet](https://github.com/2xytalha/Loglet) (v1.5.1 or later, once a verified release is available).
+Apps: [SwipeClean](https://github.com/2xytalha/SwipeClean) [Nurturia](https://github.com/2xytalha/Nurturia), and [Loglet](https://github.com/2xytalha/Loglet) (v1.5.2 or later).
 The source lists verified unsigned iPhone IPA releases; the installation tool signs them. Not AltStore PAL.
 Nurturia 0.x uses a different bundle identifier and is excluded. Existing SwipeClean-only source users can remove the old source and add this shared source without uninstalling their app.
 

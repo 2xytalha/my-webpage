@@ -42,7 +42,6 @@
       "repository": "2xytalha/Loglet",
       "minVersion": "1.5.2",
       "includePrereleases": false,
-      "allowPendingRelease": true,
       "name": "Loglet",
       "bundleIdentifier": "com.talhaates.loglet",
       "developerName": "Talha Ateş",
