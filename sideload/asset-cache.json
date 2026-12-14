@@ -95,6 +95,22 @@
     },
     "sha256": "93cb242851afce6951831f45d753b7ae3d8507eb694d41f621b8d664ee6c2674"
   },
+  "876980147": {
+    "fingerprint": [
+      "https://github.com/2xytalha/Nurturia/releases/download/v1.0.3/Nurturia-v1.0.3-unsigned.ipa",
+      1266930,
+      "2026-12-13T23:59:38Z",
+      "sha256:bf7bd0281ed1d9aa9b4dad1570b9f84fa3ff303f0c434e1e8da44c71af7926b0"
+    ],
+    "bundle": "com.talhaates.nurturia",
+    "version": "1.0.3",
+    "build": "14",
+    "minimum": "17.0",
+    "privacy": {
+      "NSCameraUsageDescription": "Scan QR labels and take plant journal photos."
+    },
+    "sha256": "bf7bd0281ed1d9aa9b4dad1570b9f84fa3ff303f0c434e1e8da44c71af7926b0"
+  },
   "867360250": {
     "fingerprint": [
       "https://github.com/2xytalha/Nurturia/releases/download/v1.0.2/Nurturia-v1.0.2-unsigned.ipa",
@@ -142,6 +158,22 @@
       "NSCameraUsageDescription": "Scan QR labels and take plant journal photos."
     },
     "sha256": "b2e92e086abccde4d243a604865243516dda53c9bdba4bf4b9b8d21a2223955f"
+  },
+  "876857291": {
+    "fingerprint": [
+      "https://github.com/2xytalha/Loglet/releases/download/v1.6.0/Loglet-v1.6.0-unsigned.ipa",
+      1950503,
+      "2026-12-13T23:19:57Z",
+      "sha256:d8edcee50871d58d5cafd60a33840caf06f93289a8408c3c7883c6047e60435a"
+    ],
+    "bundle": "com.talhaates.loglet",
+    "version": "1.6.0",
+    "build": "9",
+    "minimum": "17.0",
+    "privacy": {
+      "NSFaceIDUsageDescription": "Unlock your private budget."
+    },
+    "sha256": "d8edcee50871d58d5cafd60a33840caf06f93289a8408c3c7883c6047e60435a"
   },
   "871011381": {
     "fingerprint": [
