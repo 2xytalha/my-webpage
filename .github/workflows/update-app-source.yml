@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['sideload/apps.json', 'sideload/update_source.py', '.github/workflows/update-app-source.yml']
   schedule:
-    - cron: '23 * * * *'
+    - cron: '23 6 * * 1'
   workflow_dispatch:
 permissions:
   contents: write
